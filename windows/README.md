@@ -13,4 +13,4 @@ This folder contains security detection rules collected from multiple sources, a
 - Sigma Threat Hunting rules: 129
 - **Total rule files: 3038**
 
-Last updated: 2026-12-11 07:56:52 UTC
+Last updated: 2026-12-12 01:19:02 UTC
