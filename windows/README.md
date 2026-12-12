@@ -9,8 +9,8 @@ This folder contains security detection rules collected from multiple sources, a
 
 ## Statistics
 - Hayabusa Sysmon rules: 2408
-- Elastic Windows rules: 501
+- Elastic Windows rules: 504
 - Sigma Threat Hunting rules: 129
-- **Total rule files: 3038**
+- **Total rule files: 3041**
 
-Last updated: 2026-12-12 01:19:02 UTC
+Last updated: 2026-12-12 23:44:42 UTC
